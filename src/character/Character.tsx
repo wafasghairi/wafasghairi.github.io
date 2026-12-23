@@ -1,10 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTheme } from '../theme';
 import { CharacterEngine, FACE_CROP, FULL_CROP } from './engine';
+import type { Pose } from './poses';
 
-const SRC = `${import.meta.env.BASE_URL}character.webp`;
+const layerUrl = (name: string) => `${import.meta.env.BASE_URL}poses/${name}.webp`;
 
-export function Character({ view }: { view: 'desk' | 'face' }) {
+/** Shown only where WebGL is missing. */
+const SRC = layerUrl('still');
+
+export function Character({ view, onPose }: { view: 'desk' | 'face'; onPose?: (p: Pose | null) => void }) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const engine = useRef<CharacterEngine | null>(null);
   const [ready, setReady] = useState(false);
@@ -14,7 +18,7 @@ export function Character({ view }: { view: 'desk' | 'face' }) {
   useEffect(() => {
     if (!canvas.current) return;
     try {
-      const e = new CharacterEngine(canvas.current, view === 'desk' ? FULL_CROP : FACE_CROP, SRC, () => setReady(true));
+      const e = new CharacterEngine(canvas.current, view === 'desk' ? FULL_CROP : FACE_CROP, layerUrl, () => setReady(true), view === 'desk', onPose);
       engine.current = e;
       if (import.meta.env.DEV) (window as unknown as Record<string, unknown>)[`__${view}`] = e;
       return () => e.dispose();
@@ -22,7 +26,7 @@ export function Character({ view }: { view: 'desk' | 'face' }) {
       console.warn('Character falls back to a still image:', err);
       setFailed(true);
     }
-  }, [view]);
+  }, [view, onPose]);
 
   useEffect(() => {
     engine.current?.setGrade(dark ? [0.9, 0.82, 0.88] : [1, 1, 1]);

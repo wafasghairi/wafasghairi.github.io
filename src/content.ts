@@ -28,6 +28,7 @@ const en = {
   },
   portrait: 'Illustrated portrait of a young woman in a patterned grey hijab, resting her chin on her hand behind an HP Victus laptop. Her eyes follow the cursor.',
   /* Fields of the degree, from the official study plan. Two lines per book spine. */
+  hello: 'Hi!',
   books: [['Data', 'and BI'], ['Statistics', 'and AI'], ['ERP and', 'management'], ['Software', 'development'], ['Networks', 'and security']],
   about: {
     heading: 'From raw data to a decision, with every check in between.',
@@ -206,6 +207,7 @@ const fr: typeof en = {
     viewCv: 'Voir le CV', explore: 'Voir mes projets', github: 'Profil GitHub', mail: 'Envoyer un e-mail',
   },
   portrait: "Portrait illustré d'une jeune femme au hijab gris à motifs, le menton posé sur la main derrière un ordinateur HP Victus. Son regard suit le curseur.",
+  hello: 'Bonjour !',
   books: [['Données et', 'décisionnel'], ['Statistiques', 'et IA'], ['ERP et', 'gestion'], ['Développement', 'logiciel'], ['Réseaux et', 'sécurité']],
   about: {
     heading: 'De la donnée brute à la décision, chaque étape vérifiée.',

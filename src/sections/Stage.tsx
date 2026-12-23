@@ -1,13 +1,15 @@
+import { useState } from 'react';
 import { Character } from '../character/Character';
+import type { Pose } from '../character/poses';
 import { useLang } from '../lang';
 import { goTo } from '../scroll';
 
 const BOOKS = [
-  { to: 'sonede', x: -262, w: 404, h: 108, c: 'var(--book-1)', t: '#f9e4e4' },
-  { to: 'qualifications', x: -300, w: 440, h: 106, c: 'var(--book-2)', t: '#4a2536' },
-  { to: 'ricordi', x: -250, w: 398, h: 106, c: 'var(--book-3)', t: '#fbecea' },
-  { to: 'mobile', x: -286, w: 438, h: 108, c: 'var(--book-4)', t: '#4a2536' },
-  { to: 'duel', x: -310, w: 462, h: 112, c: 'var(--book-1)', t: '#f9e4e4' },
+  { to: 'sonede', x: -352, w: 494, h: 108, c: 'var(--book-1)', t: '#f9e4e4' },
+  { to: 'qualifications', x: -390, w: 530, h: 106, c: 'var(--book-2)', t: '#4a2536' },
+  { to: 'ricordi', x: -340, w: 488, h: 106, c: 'var(--book-3)', t: '#fbecea' },
+  { to: 'mobile', x: -376, w: 528, h: 108, c: 'var(--book-4)', t: '#4a2536' },
+  { to: 'duel', x: -400, w: 552, h: 112, c: 'var(--book-1)', t: '#f9e4e4' },
 ];
 
 /* One book per field of the degree. Each opens a project in that field, or the degree itself when there is none. */
@@ -40,15 +42,17 @@ function Books() {
 
 export function Stage() {
   const { t } = useLang();
+  const [pose, setPose] = useState<Pose | null>(null);
   return (
     <div className="stage">
       <svg className="stage-layer" viewBox="0 0 1560 1560" aria-hidden="true">
         <defs><filter id="soft" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="16" /></filter></defs>
         <g filter="url(#soft)" fill="#3a1424">
-          <ellipse cx="960" cy="1496" rx="480" ry="22" opacity=".5" /><ellipse cx="290" cy="1534" rx="140" ry="16" opacity=".42" /><ellipse cx="-90" cy="1486" rx="260" ry="20" opacity=".45" />
+          <ellipse cx="960" cy="1496" rx="480" ry="22" opacity=".5" /><ellipse cx="290" cy="1534" rx="140" ry="16" opacity={pose === 'sip' ? 0 : 0.42} style={{ transition: 'opacity .3s' }} /><ellipse cx="-90" cy="1486" rx="260" ry="20" opacity=".45" />
         </g>
       </svg>
-      <div role="img" aria-label={t.portrait}><Character view="desk" /></div>
+      <div role="img" aria-label={t.portrait}><Character view="desk" onPose={setPose} /></div>
+      <span className={`hello ${pose === 'wave' ? 'is-on' : ''}`} aria-hidden="true">{t.hello}</span>
       <Books />
     </div>
   );
