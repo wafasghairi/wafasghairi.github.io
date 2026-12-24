@@ -29,6 +29,7 @@ function Feature({ p, tone, extras }: { p: { id: string; name: string; subtitle:
 }
 
 function Card({ p }: { p: Content['otherProjects'][number] }) {
+  const { t } = useLang();
   const rx = useSpring(0, { stiffness: 200, damping: 20 }), ry = useSpring(0, { stiffness: 200, damping: 20 });
   const mx = useMotionValue(50), my = useMotionValue(0);
   const sheen = useMotionTemplate`radial-gradient(22rem circle at ${mx}% ${my}%, var(--sheen), transparent 70%)`;
@@ -43,7 +44,14 @@ function Card({ p }: { p: Content['otherProjects'][number] }) {
       <motion.span aria-hidden="true" className="card-sheen" style={{ background: sheen }} />
       <h3 className="font-display text-[1.7rem] leading-[1.15]">{p.name}</h3>
       <p className="mt-3 mb-8">{p.text}</p>
-      <div className="mt-auto"><Tech items={p.tech} /><p className="text-muted">{p.role}</p></div>
+      <div className="mt-auto"><Tech items={p.tech} /><p className="text-muted">{p.role}</p>
+        {p.code && (
+          <p className="card-links">
+            {p.live && <a href={p.live} target="_blank" rel="noreferrer" aria-label={`${t.openLive}, ${p.name}`}>{t.openLive}</a>}
+            <a href={p.code} target="_blank" rel="noreferrer" aria-label={`${t.viewCode}, ${p.name}`}>{t.viewCode}</a>
+          </p>
+        )}
+      </div>
     </motion.article>
   );
 }
@@ -57,7 +65,7 @@ export function Projects() {
       <div className="mt-12 space-y-6">
         <Feature p={t.sonede} tone="feature-rose" />
         <Feature p={t.ricordi} tone="feature-mauve" extras={t.ricordi.extras} />
-        <div className="grid gap-6 lg:grid-cols-3">{t.otherProjects.map((p) => <Card key={p.id} p={p} />)}</div>
+        <div className="grid gap-6 md:grid-cols-2">{t.otherProjects.map((p) => <Card key={p.id} p={p} />)}</div>
       </div>
       <a className="btn btn-line mt-10" href={person.github} target="_blank" rel="noreferrer"><GitHub />{t.visitGithub}</a>
     </section>

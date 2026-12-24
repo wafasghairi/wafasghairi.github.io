@@ -128,6 +128,9 @@
   .card > * { position: relative; }
   .card > .card-sheen { position: absolute; inset: 0; opacity: 0; transition: opacity .3s; }
   .card:hover > .card-sheen { opacity: 1; }
+  .card-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: .6rem 0 -.6rem; }
+  .card-links a { padding: .6rem 0; font-weight: 600; text-decoration: underline; text-underline-offset: .3em; text-decoration-thickness: 1px; }
+  .card-links a:hover { color: var(--accent-ink); text-decoration-thickness: 2px; }
 
   .tl { position: relative; padding-left: 2.4rem; }
   .tl::before, .tl-fill { content: ''; position: absolute; left: 7px; top: .7rem; bottom: 0; width: 2px; background: var(--ink); opacity: .16; }

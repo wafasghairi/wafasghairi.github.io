@@ -1,4 +1,4 @@
-/* Every fact on the site lives here, in English and in French, and every fact comes from the CV or the official study plan. */
+/* Every fact on the site lives here, in English and in French, and every fact comes from the CV, the official study plan or her GitHub repositories. */
 
 export const person = {
   email: 'sghairiwafa9@gmail.com',
@@ -12,6 +12,7 @@ export type Step = { name: string; figure: string; detail: string };
 /* `usedIn` is a project id, only set where the CV names the skill inside that project. */
 export type Skill = { name: string; usedIn?: string; note?: string };
 type SkillGroup = { group: string; items: Skill[] };
+type OtherProject = { id: string; name: string; text: string; role: string; tech: string[]; live?: string; code?: string };
 type Entry = { when: string; title: string; place: string; points: string[] };
 
 const en = {
@@ -74,8 +75,8 @@ const en = {
     {
       group: 'Programming',
       items: [
-        { name: 'Python' }, { name: 'Java', usedIn: 'mobile' }, { name: 'C' }, { name: 'JavaScript' },
-        { name: 'TypeScript' }, { name: 'HTML' }, { name: 'CSS' },
+        { name: 'Python' }, { name: 'Java', usedIn: 'sos' }, { name: 'C' }, { name: 'JavaScript', usedIn: 'cyberquest' },
+        { name: 'TypeScript', usedIn: 'my-world' }, { name: 'HTML', usedIn: 'designer' }, { name: 'CSS', usedIn: 'designer' },
       ],
     },
     {
@@ -102,6 +103,8 @@ const en = {
   projectsHeading: 'Projects',
   projectsHint: 'Two of them are shown as the process they follow. Select a stage to see what happened there.',
   stages: (name: string) => `Stages of ${name}`,
+  openLive: 'Open it',
+  viewCode: 'View code',
   visitGithub: 'Visit my GitHub',
   sonede: {
     id: 'sonede',
@@ -142,6 +145,58 @@ const en = {
   },
   otherProjects: [
     {
+      id: 'cyberquest',
+      name: 'CyberQuest',
+      text: 'A browser game that teaches cybersecurity from zero. The player joins a fictional company\'s security team and works through eight worlds of simulated labs, from networking and Linux to SQL and incident response.',
+      role: 'Browser game',
+      tech: ['JavaScript', 'HTML', 'CSS'],
+      live: 'https://wafasghairi.github.io/cyberquest/',
+      code: 'https://github.com/wafasghairi/cyberquest',
+    },
+    {
+      id: 'my-world',
+      name: 'My World',
+      text: 'A learning adventure for children of about eight, in Arabic, French and English. Each child creates a teacher and explores eight islands with it.',
+      role: 'Educational web app',
+      tech: ['React', 'TypeScript'],
+      live: 'https://wafasghairi.github.io/my-world/',
+      code: 'https://github.com/wafasghairi/my-world',
+    },
+    {
+      id: 'louage',
+      name: 'Louage!',
+      text: 'An anime-style game about three friends crossing Tunisia by louage. I added the FSEGT exam, a chapter three friends can play online, and the music for the rides.',
+      role: 'Contribution to a team project',
+      tech: ['JavaScript'],
+      live: 'https://bensalemfatma.github.io/louage-game/',
+      code: 'https://github.com/wafasghairi/louage-game',
+    },
+    {
+      id: 'designer',
+      name: 'Product designer portfolio',
+      text: 'An animated portfolio for a product design student, in French and English. Objects can be picked up and thrown, and a leather bag unfolds into a jacket on scroll.',
+      role: 'Freelance work',
+      tech: ['HTML', 'CSS', 'JavaScript'],
+      live: 'https://product-designer-sousse.vercel.app/',
+      code: 'https://github.com/wafasghairi/product-designer-portfolio',
+    },
+    {
+      id: 'sos',
+      name: 'SOS Intervention',
+      text: 'A directory of experts for home emergencies. It filters by trade and availability, sorts by GPS distance and shows everyone on a map.',
+      role: 'Android app, team of 3',
+      tech: ['Android', 'Java', 'Google Maps'],
+      code: 'https://github.com/wafasghairi/-SOS-Intervention',
+    },
+    {
+      id: 'douane',
+      name: 'Douane Temporelle',
+      text: 'A customs desk for time travellers. It registers them, validates their tickets and detects paradox risks, with an AI chatbot as the customs agent.',
+      role: 'Android app, done in a pair',
+      tech: ['Android', 'Java'],
+      code: 'https://github.com/wafasghairi/Douane-Temporelle',
+    },
+    {
       id: 'duel',
       name: 'Le Duel des Infrastructures',
       text: 'A cloud computing study comparing virtual machines and containers on resources, security and scalability, with a demonstration of a containerised deployment.',
@@ -155,14 +210,7 @@ const en = {
       role: 'Database migration',
       tech: ['React', 'Node.js', 'PostgreSQL'],
     },
-    {
-      id: 'mobile',
-      name: 'SOS Intervention and Douane Temporelle',
-      text: 'Two mobile applications with geolocation, mapping and an integrated AI API.',
-      role: 'Android apps',
-      tech: ['Android', 'Java'],
-    },
-  ],
+  ] as OtherProject[],
   timelineHeading: 'Experience',
   timeline: [
     {
@@ -253,8 +301,8 @@ const fr: typeof en = {
     {
       group: 'Programmation',
       items: [
-        { name: 'Python' }, { name: 'Java', usedIn: 'mobile' }, { name: 'C' }, { name: 'JavaScript' },
-        { name: 'TypeScript' }, { name: 'HTML' }, { name: 'CSS' },
+        { name: 'Python' }, { name: 'Java', usedIn: 'sos' }, { name: 'C' }, { name: 'JavaScript', usedIn: 'cyberquest' },
+        { name: 'TypeScript', usedIn: 'my-world' }, { name: 'HTML', usedIn: 'designer' }, { name: 'CSS', usedIn: 'designer' },
       ],
     },
     {
@@ -281,6 +329,8 @@ const fr: typeof en = {
   projectsHeading: 'Projets',
   projectsHint: "Deux d'entre eux sont présentés étape par étape. Choisissez une étape pour voir ce qui s'y passe.",
   stages: (name) => `Étapes de ${name}`,
+  openLive: 'Ouvrir',
+  viewCode: 'Voir le code',
   visitGithub: 'Voir mon GitHub',
   sonede: {
     id: 'sonede',
@@ -321,6 +371,58 @@ const fr: typeof en = {
   },
   otherProjects: [
     {
+      id: 'cyberquest',
+      name: 'CyberQuest',
+      text: 'Un jeu dans le navigateur pour apprendre la cybersécurité à partir de zéro. On rejoint l\'équipe sécurité d\'une entreprise fictive et on traverse huit mondes de labs simulés, des réseaux et de Linux au SQL et à la réponse aux incidents.',
+      role: 'Jeu web',
+      tech: ['JavaScript', 'HTML', 'CSS'],
+      live: 'https://wafasghairi.github.io/cyberquest/',
+      code: 'https://github.com/wafasghairi/cyberquest',
+    },
+    {
+      id: 'my-world',
+      name: 'My World',
+      text: 'Une aventure éducative pour les enfants d\'environ huit ans, en arabe, français et anglais. Chaque enfant crée son enseignant et explore huit îles avec lui.',
+      role: 'Application web éducative',
+      tech: ['React', 'TypeScript'],
+      live: 'https://wafasghairi.github.io/my-world/',
+      code: 'https://github.com/wafasghairi/my-world',
+    },
+    {
+      id: 'louage',
+      name: 'Louage!',
+      text: 'Un jeu de style anime sur trois amies qui traversent la Tunisie en louage. J\'y ai ajouté l\'examen FSEGT, un chapitre jouable à trois en ligne, et la musique des trajets.',
+      role: 'Contribution à un projet en équipe',
+      tech: ['JavaScript'],
+      live: 'https://bensalemfatma.github.io/louage-game/',
+      code: 'https://github.com/wafasghairi/louage-game',
+    },
+    {
+      id: 'designer',
+      name: 'Portfolio de designer produit',
+      text: 'Un portfolio animé pour une personne étudiante en design produit, en français et en anglais. Les objets s\'attrapent et se lancent, et un sac en cuir se déplie en veste au défilement.',
+      role: 'Travail en freelance',
+      tech: ['HTML', 'CSS', 'JavaScript'],
+      live: 'https://product-designer-sousse.vercel.app/?lang=fr',
+      code: 'https://github.com/wafasghairi/product-designer-portfolio',
+    },
+    {
+      id: 'sos',
+      name: 'SOS Intervention',
+      text: 'Un annuaire d\'experts pour les urgences domestiques. Il filtre par métier et disponibilité, trie par distance GPS et affiche les intervenants sur une carte.',
+      role: 'Application Android, équipe de 3',
+      tech: ['Android', 'Java', 'Google Maps'],
+      code: 'https://github.com/wafasghairi/-SOS-Intervention',
+    },
+    {
+      id: 'douane',
+      name: 'Douane Temporelle',
+      text: 'Une douane pour voyageurs temporels. Elle les enregistre, valide leurs billets et détecte les risques de paradoxe, avec un chatbot IA dans le rôle du douanier.',
+      role: 'Application Android, projet en binôme',
+      tech: ['Android', 'Java'],
+      code: 'https://github.com/wafasghairi/Douane-Temporelle',
+    },
+    {
       id: 'duel',
       name: 'Le Duel des Infrastructures',
       text: "Une étude de cloud computing qui compare machines virtuelles et conteneurs (ressources, sécurité, scalabilité), avec la démonstration d'un déploiement conteneurisé.",
@@ -333,13 +435,6 @@ const fr: typeof en = {
       text: 'Migration de Firebase vers un schéma relationnel PostgreSQL normalisé et indexé.',
       role: 'Migration de base de données',
       tech: ['React', 'Node.js', 'PostgreSQL'],
-    },
-    {
-      id: 'mobile',
-      name: 'SOS Intervention et Douane Temporelle',
-      text: "Deux applications mobiles avec géolocalisation, cartographie et intégration d'une API d'IA.",
-      role: 'Applications Android',
-      tech: ['Android', 'Java'],
     },
   ],
   timelineHeading: 'Expérience',
