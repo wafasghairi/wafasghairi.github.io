@@ -34,7 +34,7 @@ const en = {
   about: {
     heading: 'From raw data to a decision, with every check in between.',
     text: [
-      "I am in the third year of a computer science degree at FSEGT, University of Tunis El Manar, on the Business Intelligence track. It combines data and statistics, software development, and management.",
+      "I am in the third year of a Business Intelligence degree at FSEGT, University of Tunis El Manar. It combines data and statistics, software development, and management.",
       'I am rigorous about data quality. In the SONEDE BI project, every rejected row has a documented reason and the figures were reconciled between staging and warehouse.',
       'I also founded RICORDI, a business that prints and sells personalised photo products. I manage its orders, purchasing and customer relations, and led a team of five on its Odoo ERP deployment.',
     ],
@@ -225,7 +225,7 @@ const en = {
   education: {
     heading: 'Education',
     degrees: [
-      { when: '2024 to today', name: "Bachelor's degree (Licence) in Computer Science", detail: 'Business Computing, Business Intelligence track. Third year in progress.', place: 'FSEGT, Faculty of Economics and Management of Tunis, University of Tunis El Manar' },
+      { when: '2024 to today', name: "Bachelor's degree (Licence) in Business Intelligence", detail: 'Business Computing. Third year in progress.', place: 'FSEGT, Faculty of Economics and Management of Tunis, University of Tunis El Manar' },
       { when: '2023', name: 'Baccalaureate, Mathematics section', detail: '', place: 'Lycée Borj Cedria' },
     ],
     languages: 'Languages',
@@ -260,7 +260,7 @@ const fr: typeof en = {
   about: {
     heading: 'De la donnée brute à la décision, chaque étape vérifiée.',
     text: [
-      "Je suis en 3e année de licence en Informatique à la FSEGT, Université de Tunis El Manar, parcours Business Intelligence. Ma formation associe données et statistiques, développement logiciel et gestion.",
+      "Je suis en 3e année de licence en Business Intelligence à la FSEGT, Université de Tunis El Manar. Ma formation associe données et statistiques, développement logiciel et gestion.",
       'Je suis rigoureuse sur la qualité des données. Dans le projet SONEDE BI, chaque ligne rejetée est justifiée et les chiffres sont réconciliés entre le staging et l\'entrepôt.',
       "J'ai aussi fondé RICORDI, une activité d'impression et de vente de produits photo personnalisés. Je gère les commandes, les achats et la relation client, et j'ai dirigé une équipe de cinq personnes pour le déploiement de son ERP Odoo.",
     ],
@@ -451,7 +451,7 @@ const fr: typeof en = {
   education: {
     heading: 'Formation',
     degrees: [
-      { when: "2024 à aujourd'hui", name: 'Licence en Informatique', detail: 'Mention Business Computing, parcours Business Intelligence. 3e année en cours.', place: 'FSEGT, Faculté des Sciences Économiques et de Gestion de Tunis, Université de Tunis El Manar' },
+      { when: "2024 à aujourd'hui", name: 'Licence en Business Intelligence', detail: 'Mention Business Computing. 3e année en cours.', place: 'FSEGT, Faculté des Sciences Économiques et de Gestion de Tunis, Université de Tunis El Manar' },
       { when: '2023', name: 'Baccalauréat, section Mathématiques', detail: '', place: 'Lycée Borj Cedria' },
     ],
     languages: 'Langues',
