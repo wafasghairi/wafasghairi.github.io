@@ -3,6 +3,7 @@
 export const person = {
   email: 'sghairiwafa9@gmail.com',
   github: 'https://github.com/wafasghairi',
+  sonede: 'https://github.com/wafasghairi/sonede-bi',
   cv: `${import.meta.env.BASE_URL}Wafa-Sghairi-CV.pdf`,
 };
 
@@ -20,7 +21,7 @@ const en = {
   description: 'Portfolio of Wafa Sghairi, a third-year Business Intelligence student in Tunis working with data warehouses, Power BI and Odoo ERP.',
   headline: 'Business Intelligence student',
   intro:
-    'I am in the third year of my BI degree in Tunis. I have designed a complete decision-support system, from raw files to a Power BI dashboard, and deployed an Odoo ERP that follows an order from sale to payment.',
+    'I turn scattered data into clear dashboards and reliable decisions. My work covers data warehousing, Power BI and Odoo ERP.',
   nav: { home: 'Home', about: 'About', skills: 'Skills', projects: 'Projects', experience: 'Experience', qualifications: 'Education', contact: 'Contact' },
   ui: {
     skip: 'Skip to content', mainNav: 'Main', introduction: 'Introduction', openMenu: 'Open menu', closeMenu: 'Close menu',
@@ -236,8 +237,8 @@ const en = {
     { name: 'English', level: 'B2, professional communication' },
   ],
   contact: {
-    heading: 'Have a data or ERP project in mind?',
-    text: 'Write to me or call. I speak Arabic, French and English, and I am based in Tunis, Tunisia.',
+    heading: "Let's work together",
+    text: 'I am open to internships and projects in business intelligence and ERP. Based in Tunis, I speak Arabic, French and English.',
     copy: 'Copy email', copied: 'Email address copied', blocked: 'Copying is blocked here. Select the address above instead.', download: 'Download CV',
   },
 };
@@ -247,7 +248,7 @@ const fr: typeof en = {
   description: 'Portfolio de Wafa Sghairi, étudiante en 3e année de Business Intelligence à Tunis : entrepôts de données, Power BI et ERP Odoo.',
   headline: 'Étudiante en Business Intelligence',
   intro:
-    "Je suis en 3e année de licence BI à Tunis. J'ai conçu un système décisionnel complet, des fichiers bruts au tableau de bord Power BI, et déployé un ERP Odoo qui suit une commande de la vente au paiement.",
+    "Je transforme des données dispersées en tableaux de bord clairs et en décisions fiables. Je travaille sur les entrepôts de données, Power BI et l'ERP Odoo.",
   nav: { home: 'Accueil', about: 'À propos', skills: 'Compétences', projects: 'Projets', experience: 'Expérience', qualifications: 'Formation', contact: 'Contact' },
   ui: {
     skip: 'Aller au contenu', mainNav: 'Navigation principale', introduction: 'Présentation', openMenu: 'Ouvrir le menu', closeMenu: 'Fermer le menu',
@@ -462,8 +463,8 @@ const fr: typeof en = {
     { name: 'Anglais', level: 'B2, communication professionnelle' },
   ],
   contact: {
-    heading: 'Un projet data ou ERP en tête ?',
-    text: 'Écrivez-moi ou appelez-moi. Je parle arabe, français et anglais, et je suis basée à Tunis, en Tunisie.',
+    heading: 'Travaillons ensemble',
+    text: 'Je suis ouverte aux stages et aux projets en Business Intelligence et ERP. Basée à Tunis, je parle arabe, français et anglais.',
     copy: "Copier l'e-mail", copied: 'Adresse e-mail copiée', blocked: "La copie est bloquée ici. Sélectionnez l'adresse ci-dessus.", download: 'Télécharger le CV',
   },
 };

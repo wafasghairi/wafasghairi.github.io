@@ -7,7 +7,7 @@ import { GitHub } from '../ui/icons';
 
 const Tech = ({ items }: { items: string[] }) => <p className="font-semibold text-accent-ink">{items.join(', ')}</p>;
 
-function Feature({ p, tone, extras }: { p: { id: string; name: string; subtitle: string; date: string; role: string; tech: string[]; steps: Step[] }; tone: string; extras?: string[] }) {
+function Feature({ p, tone, extras, code }: { p: { id: string; name: string; subtitle: string; date: string; role: string; tech: string[]; steps: Step[] }; tone: string; extras?: string[]; code?: string }) {
   const { t } = useLang();
   return (
     <article id={p.id} className={`feature ${tone}`}>
@@ -20,6 +20,7 @@ function Feature({ p, tone, extras }: { p: { id: string; name: string; subtitle:
           <Tech items={p.tech} />
           <p>{p.role}</p>
           <p className="text-muted">{p.date}</p>
+          {code && <p className="card-links"><a href={code} target="_blank" rel="noreferrer" aria-label={`${t.viewCode}, ${p.name}`}>{t.viewCode}</a></p>}
         </div>
       </div>
       <Flow steps={p.steps} label={t.stages(p.name)} />
@@ -63,7 +64,7 @@ export function Projects() {
       <h2 className="h-xl">{t.projectsHeading}</h2>
       <p className="mt-4 max-w-[56ch] text-lg text-muted">{t.projectsHint}</p>
       <div className="mt-12 space-y-6">
-        <Feature p={t.sonede} tone="feature-rose" />
+        <Feature p={t.sonede} tone="feature-rose" code={person.sonede} />
         <Feature p={t.ricordi} tone="feature-mauve" extras={t.ricordi.extras} />
         <div className="grid gap-6 md:grid-cols-2">{t.otherProjects.map((p) => <Card key={p.id} p={p} />)}</div>
       </div>
