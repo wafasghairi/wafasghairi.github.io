@@ -21,7 +21,7 @@ const en = {
   description: 'Portfolio of Wafa Sghairi, a third-year Business Intelligence student in Tunis working with data warehouses, Power BI and Odoo ERP.',
   headline: 'Business Intelligence student',
   intro:
-    'I turn scattered data into clear dashboards and reliable decisions. My work covers data warehousing, Power BI and Odoo ERP.',
+    'From data analysis to software development, I design digital solutions that meet real business needs. My training brings together data and AI, software development, ERP and management, networks and security.',
   nav: { home: 'Home', about: 'About', skills: 'Skills', projects: 'Projects', experience: 'Experience', qualifications: 'Education', contact: 'Contact' },
   ui: {
     skip: 'Skip to content', mainNav: 'Main', introduction: 'Introduction', openMenu: 'Open menu', closeMenu: 'Close menu',
@@ -238,7 +238,7 @@ const en = {
   ],
   contact: {
     heading: "Let's work together",
-    text: 'I build Power BI dashboards, data warehouses, Odoo ERP solutions and websites. I am available for freelance projects, collaborations and internships, in Arabic, French and English.',
+    text: 'I am open to professional opportunities, projects and collaborations in data, web and mobile development, and ERP. I work in Arabic, French and English.',
     copy: 'Copy email', copied: 'Email address copied', blocked: 'Copying is blocked here. Select the address above instead.', download: 'Download CV',
   },
 };
@@ -248,7 +248,7 @@ const fr: typeof en = {
   description: 'Portfolio de Wafa Sghairi, étudiante en 3e année de Business Intelligence à Tunis : entrepôts de données, Power BI et ERP Odoo.',
   headline: 'Étudiante en Business Intelligence',
   intro:
-    "Je transforme des données dispersées en tableaux de bord clairs et en décisions fiables. Je travaille sur les entrepôts de données, Power BI et l'ERP Odoo.",
+    "De l'analyse de données au développement logiciel, je conçois des solutions numériques qui répondent à de vrais besoins métier. Ma formation réunit données et IA, développement logiciel, ERP et gestion, réseaux et sécurité.",
   nav: { home: 'Accueil', about: 'À propos', skills: 'Compétences', projects: 'Projets', experience: 'Expérience', qualifications: 'Formation', contact: 'Contact' },
   ui: {
     skip: 'Aller au contenu', mainNav: 'Navigation principale', introduction: 'Présentation', openMenu: 'Ouvrir le menu', closeMenu: 'Fermer le menu',
@@ -464,7 +464,7 @@ const fr: typeof en = {
   ],
   contact: {
     heading: 'Travaillons ensemble',
-    text: 'Je réalise des tableaux de bord Power BI, des entrepôts de données, des solutions ERP Odoo et des sites web. Je suis disponible pour des missions freelance, des collaborations et des stages, en arabe, français et anglais.',
+    text: 'Je suis ouverte aux opportunités professionnelles, aux projets et aux collaborations en data, développement web et mobile, et ERP. Je travaille en arabe, français et anglais.',
     copy: "Copier l'e-mail", copied: 'Adresse e-mail copiée', blocked: "La copie est bloquée ici. Sélectionnez l'adresse ci-dessus.", download: 'Télécharger le CV',
   },
 };
