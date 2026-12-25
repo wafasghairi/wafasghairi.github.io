@@ -238,7 +238,7 @@ const en = {
   ],
   contact: {
     heading: "Let's work together",
-    text: 'I am open to internships and projects in business intelligence and ERP. Based in Tunis, I speak Arabic, French and English.',
+    text: 'I build Power BI dashboards, data warehouses, Odoo ERP solutions and websites. I am available for freelance projects, collaborations and internships, in Arabic, French and English.',
     copy: 'Copy email', copied: 'Email address copied', blocked: 'Copying is blocked here. Select the address above instead.', download: 'Download CV',
   },
 };
@@ -464,7 +464,7 @@ const fr: typeof en = {
   ],
   contact: {
     heading: 'Travaillons ensemble',
-    text: 'Je suis ouverte aux stages et aux projets en Business Intelligence et ERP. Basée à Tunis, je parle arabe, français et anglais.',
+    text: 'Je réalise des tableaux de bord Power BI, des entrepôts de données, des solutions ERP Odoo et des sites web. Je suis disponible pour des missions freelance, des collaborations et des stages, en arabe, français et anglais.',
     copy: "Copier l'e-mail", copied: 'Adresse e-mail copiée', blocked: "La copie est bloquée ici. Sélectionnez l'adresse ci-dessus.", download: 'Télécharger le CV',
   },
 };
