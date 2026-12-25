@@ -8,8 +8,8 @@ const BOOKS = [
   { to: 'sonede', x: -352, w: 494, h: 108, c: 'var(--book-1)', t: '#f9e4e4' },
   { to: 'qualifications', x: -390, w: 530, h: 106, c: 'var(--book-2)', t: '#4a2536' },
   { to: 'ricordi', x: -340, w: 488, h: 106, c: 'var(--book-3)', t: '#fbecea' },
-  { to: 'mobile', x: -376, w: 528, h: 108, c: 'var(--book-4)', t: '#4a2536' },
-  { to: 'duel', x: -400, w: 552, h: 112, c: 'var(--book-1)', t: '#f9e4e4' },
+  { to: 'sos', x: -376, w: 528, h: 108, c: 'var(--book-4)', t: '#4a2536' },
+  { to: 'cyberquest', x: -400, w: 552, h: 112, c: 'var(--book-1)', t: '#f9e4e4' },
 ];
 
 /* One book per field of the degree. Each opens a project in that field, or the degree itself when there is none. */

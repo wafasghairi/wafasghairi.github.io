@@ -61,7 +61,7 @@ const en = {
     {
       group: 'Databases',
       items: [
-        { name: 'SQL Server', usedIn: 'sonede' }, { name: 'SQL' }, { name: 'PostgreSQL', usedIn: 'fitzone' },
+        { name: 'SQL Server', usedIn: 'sonede' }, { name: 'SQL' }, { name: 'PostgreSQL' },
         { name: 'MySQL' }, { name: 'Oracle' }, { name: 'MongoDB' },
       ],
     },
@@ -84,7 +84,7 @@ const en = {
       group: 'Networks and systems',
       items: [
         { name: 'Networking fundamentals' }, { name: 'Operating systems' }, { name: 'IT security' },
-        { name: 'Virtualisation', usedIn: 'duel' },
+        { name: 'Virtualisation' },
       ],
     },
     {
@@ -97,7 +97,7 @@ const en = {
       group: 'Tools',
       items: [
         { name: 'SSMS' }, { name: 'Advanced Excel' }, { name: 'Oracle SQL Developer' }, { name: 'bpmn.io' },
-        { name: 'Git and GitHub' }, { name: 'Docker', usedIn: 'duel' }, { name: 'Android Studio' }, { name: 'VS Code' },
+        { name: 'Git and GitHub' }, { name: 'Docker' }, { name: 'Android Studio' }, { name: 'VS Code' },
       ],
     },
   ] as SkillGroup[],
@@ -106,7 +106,7 @@ const en = {
   stages: (name: string) => `Stages of ${name}`,
   openLive: 'Open it',
   viewCode: 'View code',
-  visitGithub: 'Visit my GitHub',
+  visitGithub: 'More projects on GitHub',
   sonede: {
     id: 'sonede',
     name: 'SONEDE BI',
@@ -164,15 +164,6 @@ const en = {
       code: 'https://github.com/wafasghairi/my-world',
     },
     {
-      id: 'louage',
-      name: 'Louage!',
-      text: 'An anime-style game about three friends crossing Tunisia by louage. I added the FSEGT exam, a chapter three friends can play online, and the music for the rides.',
-      role: 'Contribution to a team project',
-      tech: ['JavaScript'],
-      live: 'https://bensalemfatma.github.io/louage-game/',
-      code: 'https://github.com/wafasghairi/louage-game',
-    },
-    {
       id: 'designer',
       name: 'Product designer portfolio',
       text: 'An animated portfolio for a product design student, in French and English. Objects can be picked up and thrown, and a leather bag unfolds into a jacket on scroll.',
@@ -188,28 +179,6 @@ const en = {
       role: 'Android app, team of 3',
       tech: ['Android', 'Java', 'Google Maps'],
       code: 'https://github.com/wafasghairi/-SOS-Intervention',
-    },
-    {
-      id: 'douane',
-      name: 'Douane Temporelle',
-      text: 'A customs desk for time travellers. It registers them, validates their tickets and detects paradox risks, with an AI chatbot as the customs agent.',
-      role: 'Android app, done in a pair',
-      tech: ['Android', 'Java'],
-      code: 'https://github.com/wafasghairi/Douane-Temporelle',
-    },
-    {
-      id: 'duel',
-      name: 'Le Duel des Infrastructures',
-      text: 'A cloud computing study comparing virtual machines and containers on resources, security and scalability, with a demonstration of a containerised deployment.',
-      role: 'Done in a pair, 2026',
-      tech: ['Docker', 'Virtualisation'],
-    },
-    {
-      id: 'fitzone',
-      name: 'FitZone',
-      text: 'A migration from Firebase to a normalised, indexed relational schema in PostgreSQL.',
-      role: 'Database migration',
-      tech: ['React', 'Node.js', 'PostgreSQL'],
     },
   ] as OtherProject[],
   timelineHeading: 'Experience',
@@ -287,7 +256,7 @@ const fr: typeof en = {
     {
       group: 'Bases de données',
       items: [
-        { name: 'SQL Server', usedIn: 'sonede' }, { name: 'SQL' }, { name: 'PostgreSQL', usedIn: 'fitzone' },
+        { name: 'SQL Server', usedIn: 'sonede' }, { name: 'SQL' }, { name: 'PostgreSQL' },
         { name: 'MySQL' }, { name: 'Oracle' }, { name: 'MongoDB' },
       ],
     },
@@ -310,7 +279,7 @@ const fr: typeof en = {
       group: 'Réseaux et systèmes',
       items: [
         { name: 'Fondamentaux des réseaux' }, { name: "Systèmes d'exploitation" }, { name: 'Sécurité IT' },
-        { name: 'Virtualisation', usedIn: 'duel' },
+        { name: 'Virtualisation' },
       ],
     },
     {
@@ -323,7 +292,7 @@ const fr: typeof en = {
       group: 'Outils',
       items: [
         { name: 'SSMS' }, { name: 'Excel avancé' }, { name: 'Oracle SQL Developer' }, { name: 'bpmn.io' },
-        { name: 'Git et GitHub' }, { name: 'Docker', usedIn: 'duel' }, { name: 'Android Studio' }, { name: 'VS Code' },
+        { name: 'Git et GitHub' }, { name: 'Docker' }, { name: 'Android Studio' }, { name: 'VS Code' },
       ],
     },
   ],
@@ -332,7 +301,7 @@ const fr: typeof en = {
   stages: (name) => `Étapes de ${name}`,
   openLive: 'Ouvrir',
   viewCode: 'Voir le code',
-  visitGithub: 'Voir mon GitHub',
+  visitGithub: 'Plus de projets sur GitHub',
   sonede: {
     id: 'sonede',
     name: 'SONEDE BI',
@@ -390,15 +359,6 @@ const fr: typeof en = {
       code: 'https://github.com/wafasghairi/my-world',
     },
     {
-      id: 'louage',
-      name: 'Louage!',
-      text: 'Un jeu de style anime sur trois amies qui traversent la Tunisie en louage. J\'y ai ajouté l\'examen FSEGT, un chapitre jouable à trois en ligne, et la musique des trajets.',
-      role: 'Contribution à un projet en équipe',
-      tech: ['JavaScript'],
-      live: 'https://bensalemfatma.github.io/louage-game/',
-      code: 'https://github.com/wafasghairi/louage-game',
-    },
-    {
       id: 'designer',
       name: 'Portfolio de designer produit',
       text: 'Un portfolio animé pour une personne étudiante en design produit, en français et en anglais. Les objets s\'attrapent et se lancent, et un sac en cuir se déplie en veste au défilement.',
@@ -414,28 +374,6 @@ const fr: typeof en = {
       role: 'Application Android, équipe de 3',
       tech: ['Android', 'Java', 'Google Maps'],
       code: 'https://github.com/wafasghairi/-SOS-Intervention',
-    },
-    {
-      id: 'douane',
-      name: 'Douane Temporelle',
-      text: 'Une douane pour voyageurs temporels. Elle les enregistre, valide leurs billets et détecte les risques de paradoxe, avec un chatbot IA dans le rôle du douanier.',
-      role: 'Application Android, projet en binôme',
-      tech: ['Android', 'Java'],
-      code: 'https://github.com/wafasghairi/Douane-Temporelle',
-    },
-    {
-      id: 'duel',
-      name: 'Le Duel des Infrastructures',
-      text: "Une étude de cloud computing qui compare machines virtuelles et conteneurs (ressources, sécurité, scalabilité), avec la démonstration d'un déploiement conteneurisé.",
-      role: 'Projet en binôme, 2026',
-      tech: ['Docker', 'Virtualisation'],
-    },
-    {
-      id: 'fitzone',
-      name: 'FitZone',
-      text: 'Migration de Firebase vers un schéma relationnel PostgreSQL normalisé et indexé.',
-      role: 'Migration de base de données',
-      tech: ['React', 'Node.js', 'PostgreSQL'],
     },
   ],
   timelineHeading: 'Expérience',
